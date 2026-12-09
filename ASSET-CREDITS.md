@@ -1,0 +1,1 @@
+Planet maps: Solar System Scope (https://www.solarsystemscope.com/textures/), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Based on NASA imagery and elevation data. Original embedded maps resampled for rendering; downloaded surface maps retained unchanged. Scene is fictional, not a scale model. Gear8 is not redistributed.
